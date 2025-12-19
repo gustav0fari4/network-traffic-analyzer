@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Data (do not commit captures)
+data/*.pcap
+data/*.pcapng
+data/*.cap
+
+# Generated outputs
+output/
